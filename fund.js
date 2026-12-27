@@ -27,7 +27,7 @@
     '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:baseline">' +
       '<div style="font-size:15px;font-weight:700">FIRE · Ek ka Paanch</div>' +
       '<div style="font-size:12px;color:' + C.mid + '">' + head + ' · prices of ' + day(F.asOf) + '</div></div>' +
-    '<div style="font-size:11px;color:' + C.mid + ';margin-top:4px">A personal portfolio run by AI (Claude as fund head) as a public experiment. Not investment advice, not a fund open to investors. Paper-money tests are labelled as paper.</div>' +
+    '<div style="font-size:11px;color:' + C.mid + ';margin-top:4px">An AI-run portfolio: Claude is the fund head, as a public experiment. Not investment advice, not a fund open to investors. Paper-money tests are labelled as paper.</div>' +
     '<div style="font-size:30px;font-weight:800;margin:6px 0 2px;font-variant-numeric:tabular-nums">' + money(F.total) + '</div>' +
     (F.complete ? '' : '<div style="font-size:12px;color:' + C.gold + ';margin-bottom:8px">Not the full fund yet. Waiting for: ' + F.waiting.join(", ") + '.</div>') +
     '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:8px;margin-top:8px">' +
