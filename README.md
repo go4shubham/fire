@@ -1,9 +1,10 @@
-# FIRE · Ek ka Paanch
+# FIRE: the AI-run portfolio chasing 10x
 
-An AI-run portfolio, with Claude as fund head, run as a public experiment. The goal: ₹50L to ₹5 Cr at 50% a year.
+An AI-run portfolio, with Claude as fund head, run as a public experiment. Results are shown as percentages.
 
-- `index.html`: the FIRE dashboard (fund value, calls, trading bot, Testing Lab).
-- `testing.html`: the Testing Lab (paper-money strategies on live Binance prices, rolling backtests, news, lessons).
-- Updated automatically from the fund's machine.
+- `index.html`: the FIRE dashboard (research tabs, the live record in %, calls, trading bot, Testing Lab).
+- `testing.html`: the Testing Lab (paper-money strategies on live Binance prices, rolling backtests, news, daily journey and video scripts).
+- `team/`: the team view, password protected.
+- Updated automatically every 30 minutes.
 
 Not investment advice. Not a fund open to investors. Paper-money tests are labelled as paper.

@@ -49,7 +49,7 @@
     '<div style="max-width:1200px;margin:0 auto;padding:12px 16px 0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;color:' + C.text + '">' +
     '<div style="background:' + C.card + ';border:1px solid ' + C.border + ';border-radius:12px;padding:16px">' +
     '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:baseline">' +
-      '<div style="font-size:15px;font-weight:700">FIRE · Ek ka Paanch</div>' +
+      '<div style="font-size:15px;font-weight:700">FIRE · the AI-run portfolio chasing 10x</div>' +
       '<div style="font-size:12px;color:' + C.mid + '">' + head + ' · prices of ' + day(F.asOf) + '</div></div>' +
     '<div style="font-size:11px;color:' + C.mid + ';margin-top:4px">An AI-run portfolio: Claude is the fund head, as a public experiment. Not investment advice, not a fund open to investors. Paper-money tests are labelled as paper.</div>' +
     '<div style="font-size:30px;font-weight:800;margin:6px 0 2px;font-variant-numeric:tabular-nums">' + money(F.total) + '</div>' +
