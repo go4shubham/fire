@@ -38,7 +38,7 @@
       '</div>' +
       '<div style="margin-top:12px;font-size:12px;color:' + C.mid + ';display:flex;justify-content:space-between"><span>Progress to 10x</span><span>' + (started ? ten.toFixed(1) + '%' : '–') + '</span></div>' +
       '<div style="height:8px;background:' + C.card2 + ';border-radius:4px;margin-top:4px"><div style="height:8px;border-radius:4px;width:' + ten + '%;background:' + C.gold + '"></div></div>' +
-      calls() + bot() + '</div></div>';
+      bot() + '</div></div>';
     return;
   }
   var s = F.start, prog = Math.min(100, F.progress || 0);
@@ -66,7 +66,7 @@
     '<div style="height:8px;background:' + C.card2 + ';border-radius:4px;margin-top:4px"><div style="height:8px;border-radius:4px;width:' + prog + '%;background:' + C.gold + '"></div></div>' +
     '<div style="display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12px;color:' + C.mid + '">' +
       parts.map(function (p) { return '<span>' + p[0] + ' <b style="color:' + C.text + '">' + money(p[1]) + '</b></span>'; }).join("") +
-    '</div>' + calls() + bot() + '</div></div>';
+    '</div>' + bot() + '</div></div>';
   function bot() {
     var B = window.FIRE_BOT;
     if (!B) return "";
@@ -116,18 +116,6 @@
       '</details></div>';
   }
   function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
-  function calls() {
-    var dz = F.decisions;
-    if (!dz || !dz.calls) return "";
-    var tone = { EXIT: C.red, HOLD: C.gold, KEEP: "#3b82f6", WAIT: C.gold, SKIP: C.mid, START: C.green, ADD: C.green, TRIM: C.red };
-    return '<div style="border-top:1px solid ' + C.border + ';margin-top:14px;padding-top:12px">' +
-      '<div style="font-size:14px;font-weight:700">Fund head calls for ' + esc(dz["for"]) + '</div>' +
-      '<div style="font-size:12px;color:' + C.mid + ';margin:2px 0 8px">' + esc(dz.note) + ' These replace the older Decisions box below.</div>' +
-      dz.calls.map(function (c) {
-        return '<div style="display:flex;gap:10px;padding:6px 0;border-top:1px solid ' + C.border + ';font-size:13px;line-height:1.45">' +
-          '<span style="min-width:44px;font-weight:700;color:' + (tone[c.a] || C.text) + '">' + esc(c.a) + '</span>' +
-          '<span><b>' + esc(c.n) + (c.qty ? ' · ' + c.qty : '') + '</b> <span style="color:' + C.mid + '">' + esc(c.why) + '</span></span></div>';
-      }).join("") + '</div>';
-  }
+  // The fund head's calls moved to the Decisions box on Home (src/fire.jsx.txt, 28 Dec 2026), replacing the old exit list.
   el.innerHTML = html;
 })();
