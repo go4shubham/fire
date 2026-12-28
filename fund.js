@@ -26,17 +26,17 @@
       '<div style="max-width:1200px;margin:0 auto;padding:12px 16px 0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;color:' + C.text + '">' +
       '<div style="background:' + C.card + ';border:1px solid ' + C.border + ';border-radius:12px;padding:16px">' +
       '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:baseline">' +
-        '<div style="font-size:15px;font-weight:700">FIRE · the AI-run portfolio chasing 10x</div>' +
+        '<div style="font-size:15px;font-weight:700">FIRE · the AI-run portfolio</div>' +
         '<div style="font-size:12px;color:' + C.mid + '">' + (started ? "Started " + day(F.startDate) : "The live record starts " + day(F.startOnOrAfter)) + ' · prices of ' + day(F.asOf) + '</div></div>' + DISC +
       '<div style="font-size:30px;font-weight:800;margin:6px 0 0;font-variant-numeric:tabular-nums;color:' + (started ? col(F.sinceStart) : C.text) + '">' + (started ? pct(F.sinceStart) : "Day 0") + '</div>' +
       '<div style="font-size:12px;color:' + C.mid + '">' + (started ? "since the start" : "Returns show from the first day's close") + '</div>' +
       '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:8px;margin-top:10px">' +
         box("This month", pct(F.month), col(F.month)) + box("Since start", pct(F.sinceStart), col(F.sinceStart)) +
         box("This year", F.year == null ? "after 12 months" : pct(F.year), col(F.year)) + box("Record high", pct(F.recordPct), col(F.recordPct)) +
-        box("50% a year path needs", pct(F.pathPct), onP == null ? C.text : onP ? C.green : C.red, onP == null ? "" : onP ? "On the path" : "Behind the path") +
+        box("Goal path: 50% a year", pct(F.pathPct), onP == null ? C.text : onP ? C.green : C.red, onP == null ? "" : onP ? "On the path" : "Behind the path") +
         box("Nifty since start", pct(F.niftySinceStart), col(F.niftySinceStart)) +
       '</div>' +
-      '<div style="margin-top:12px;font-size:12px;color:' + C.mid + ';display:flex;justify-content:space-between"><span>Progress to 10x</span><span>' + (started ? ten.toFixed(1) + '%' : '–') + '</span></div>' +
+      '<div style="margin-top:12px;font-size:12px;color:' + C.mid + ';display:flex;justify-content:space-between"><span>Progress to the 10x goal</span><span>' + (started ? ten.toFixed(1) + '%' : '–') + '</span></div>' +
       '<div style="height:8px;background:' + C.card2 + ';border-radius:4px;margin-top:4px"><div style="height:8px;border-radius:4px;width:' + ten + '%;background:' + C.gold + '"></div></div>' +
       bot() + '</div></div>';
     return;
@@ -49,7 +49,7 @@
     '<div style="max-width:1200px;margin:0 auto;padding:12px 16px 0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;color:' + C.text + '">' +
     '<div style="background:' + C.card + ';border:1px solid ' + C.border + ';border-radius:12px;padding:16px">' +
     '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:baseline">' +
-      '<div style="font-size:15px;font-weight:700">FIRE · the AI-run portfolio chasing 10x</div>' +
+      '<div style="font-size:15px;font-weight:700">FIRE · the AI-run portfolio</div>' +
       '<div style="font-size:12px;color:' + C.mid + '">' + head + ' · prices of ' + day(F.asOf) + '</div></div>' +
     '<div style="font-size:11px;color:' + C.mid + ';margin-top:4px">An AI-run portfolio: Claude is the fund head, as a public experiment. Not investment advice, not a fund open to investors. Paper-money tests are labelled as paper.</div>' +
     '<div style="font-size:30px;font-weight:800;margin:6px 0 2px;font-variant-numeric:tabular-nums">' + money(F.total) + '</div>' +
